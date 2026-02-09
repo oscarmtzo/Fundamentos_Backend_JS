@@ -20,3 +20,6 @@
     //  esta es la primera impresion
 
   ```
+
+  ##Tarea 1 / Laboratorio 1:
+  !()[]
