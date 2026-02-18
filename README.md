@@ -23,4 +23,8 @@
 
   ##Tarea 1 / Laboratorio 1
 
-()[./img/LabI.png]
+()[./img/LabI.png]..
+
+## Visualizando el CallStack del Runtime de JavaScript para entender los callbacks
+
+![JSFlow - visualizador de callstack, event Loop y queues](https://jsflow.info/examples/promises-basic?hl=es)

@@ -44,7 +44,30 @@ const palindromoChecker = cadena => {
         }
     };
 
-    return console.log(`Resultado: ${result}`,"\n"); //false;
+    return console.log(`Es palindromo?: ${result}`,"\n"); //false;
 };
 palindromoChecker('hola mundo');
 palindromoChecker('ana');
+
+function numeroPrimoChecker(numero) {
+    let isPrimo = undefined;
+    if(numero%2 == 0) {
+        isPrimo = true;
+    }
+    return console.log(`Es primo: ${isPrimo}`);
+}
+
+numeroPrimoChecker(2);
+
+const bubbleSort = arreglo => {
+    let nuevoArreglo = [];
+    for(let i = 1; i > arreglo.length; i++) {
+        if( arreglo[arreglo.length - 2] < arreglo[i]){
+
+        }
+    }
+    return nuevoArreglo.length === 0 ? undefined: nuevoArreglo;
+}
+
+bubbleSort([2, 5, 0, -1])
+console.log([2, 5, 0, -1][-2])

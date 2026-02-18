@@ -109,3 +109,52 @@ primeraFuncion(segundaFuncion, "hola desde la segunda funcion");
 
 (()=> console.log('hola desde el anonimato 👻'))()
 
+/**
+ * ENCAPSULAMIENTO
+ * para evitar que se modifiquen o te equivoques se modifican de otra forma y tienen:
+ * - METODOS PRIVADOS
+ * - ATRIBUTOS PRIVADOS
+ */
+
+class Animal {
+    #owner = "anyone"; //variable de tipo de privada 
+    #born() {
+        console.log('a new animal was born');
+    } //metodo privado que solo puede ser ejecutado por metodos dentro de la clase
+    constructor(name){
+        /**
+         * @property se usa @this - se pasa el valor del parametro para decirle que con this.propertyName se asigne el valor 
+         */
+        this.name = name;
+        this.#owner = `Pet owner of ${this.name}`;
+    }
+    
+    /**
+     * @property variable que se puede acceder por todas las instancias  
+     */
+    static performance = 10; 
+
+    /**
+     * static @function - soolo existe dentro de la clase y no puede ser accesible desde fuera 
+     * @returns 
+     */
+    static exist() {
+        return true;
+    }
+
+    /**
+     * @function esta funcion si pude ser accesido desde la instancia 
+     */
+    breathe () {
+        console.log("breathing")
+    }
+
+    get ownership(){
+        return this.#owner;
+    }
+
+    set changeOwner(owner){
+        this.#owner = owner;
+    }
+}
+const caballito = new Animal('Spirit');
