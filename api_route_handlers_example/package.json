@@ -1,0 +1,14 @@
+{
+  "name": "api_route_handlers_example",
+  "version": "1.0.0",
+  "description": "ejemplo de CRUD con node y express",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
